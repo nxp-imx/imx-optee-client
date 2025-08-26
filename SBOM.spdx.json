@@ -1,0 +1,60 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2025-08-24T08:09:40Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.20"
+  },
+  "name": "imx-optee-client-LF_6.12.34_2.1.0",
+  "dataLicense": "CC0-1.0",
+  "hasExtractedLicensingInfos": [
+    {
+      "licenseId": "LicenseRef-6b410279-d11a-455b-bd63-43d9e3236895",
+      "extractedText": "Copyright (c) <YEAR>, <OWNER>\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n  * Redistributions of source code must retain the above copyright notice, this\n    list of conditions and the following disclaimer.\n\n  * Redistributions in binary form must reproduce the above copyright notice,\n    this list of conditions and the following disclaimer in the documentation\n    and/or other materials provided with the distribution.\n\n  * Neither the name of the <ORGANIZATION> nor the names of its contributors may\n    be used to endorse or promote products derived from this software without\n    specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR\nANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS\nOF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\nTHEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING\nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN\nIF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "name": "[base] BSD 2.0 (base license)"
+    }
+  ],
+  "documentNamespace": "https://nxp.com/spdx/ed6d21ee-b99e-4dea-bc28-aa1677bf8745",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-ed6d21ee-b99e-4dea-bc28-aa1677bf8745",
+      "name": "imx-optee-client",
+      "versionInfo": "LF_6.12.34_2.1.0",
+      "licenseConcluded": "(BSD-2-Clause)",
+      "licenseDeclared": "(BSD-2-Clause)",
+      "downloadLocation": "https://github.com/nxp-imx/imx-optee-client -b lf-6.12.34-2.1.0",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-5a0f2ed2-da31-4fbd-a035-5e2c55357500",
+      "name": "optee_client",
+      "versionInfo": "4.6.0-rc1",
+      "licenseConcluded": "LicenseRef-6b410279-d11a-455b-bd63-43d9e3236895",
+      "licenseDeclared": "NOASSERTION",
+      "homepage": "https://github.com/OP-TEE/optee_client",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: optee_client",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-ed6d21ee-b99e-4dea-bc28-aa1677bf8745"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-ed6d21ee-b99e-4dea-bc28-aa1677bf8745",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-5a0f2ed2-da31-4fbd-a035-5e2c55357500"
+    }
+  ]
+}
