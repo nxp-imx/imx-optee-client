@@ -1,0 +1,64 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-01-26T02:10:13Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.26"
+  },
+  "name": "imx-optee-client-LF_6.18.2_1.0.0",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/3baaa0b9-12f1-4802-9e3d-70226c8e73c1",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-3baaa0b9-12f1-4802-9e3d-70226c8e73c1",
+      "name": "imx-optee-client",
+      "versionInfo": "LF_6.18.2_1.0.0",
+      "licenseConcluded": "(BSD-2-Clause)",
+      "licenseDeclared": "(BSD-2-Clause)",
+      "downloadLocation": "https://github.com/nxp-imx/imx-optee-client -b lf-6.18.2-1.0.0",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-ed76341f-cfae-4069-9320-a54baeb7133c",
+      "name": "optee_client",
+      "versionInfo": "4.8.0",
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "homepage": "https://github.com/OP-TEE/optee_client",
+      "downloadLocation": "http://http.debian.net/debian/pool/main/o/optee-client",
+      "originator": "Organization: debian",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "93d8af05-c51e-410d-badd-6a976a34de57",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:deb/debian/optee-client@4.8.0-1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-3baaa0b9-12f1-4802-9e3d-70226c8e73c1"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3baaa0b9-12f1-4802-9e3d-70226c8e73c1",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-ed76341f-cfae-4069-9320-a54baeb7133c"
+    }
+  ]
+}
