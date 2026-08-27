@@ -1,0 +1,53 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-08-25T03:36:58Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.28"
+  },
+  "name": "imx-optee-client-lf-6.18.37-2.1.0",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/71ad691c-b861-4900-8b6f-9225d57eedf6",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-71ad691c-b861-4900-8b6f-9225d57eedf6",
+      "name": "imx-optee-client",
+      "versionInfo": "lf-6.18.37-2.1.0",
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "downloadLocation": "https://github.com/nxp-imx/imx-optee-client -b lf-6.18.37-2.1.0",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-71ad691c-b861-4900-8b6f-9225d57eedf6---0f7fcc8b-3543-4f2e-9ec5-8f43bdd26cb5",
+      "name": "optee_client",
+      "versionInfo": "4.10.0",
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "homepage": "https://github.com/OP-TEE/optee_client",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: unknown",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-71ad691c-b861-4900-8b6f-9225d57eedf6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-71ad691c-b861-4900-8b6f-9225d57eedf6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-71ad691c-b861-4900-8b6f-9225d57eedf6---0f7fcc8b-3543-4f2e-9ec5-8f43bdd26cb5"
+    }
+  ]
+}
